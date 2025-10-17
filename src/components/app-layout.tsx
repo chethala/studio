@@ -8,6 +8,7 @@ import {
 } from '@/components/ui/sidebar';
 import { SidebarNav } from '@/components/sidebar-nav';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { portfolioData } from '@/lib/data';
 
 export function AppLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -16,12 +17,12 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
         <SidebarHeader className="p-4">
           <div className="flex items-center gap-3">
             <Avatar>
-              <AvatarImage src="https://picsum.photos/seed/avatar/40/40" alt="User Avatar" />
-              <AvatarFallback>JD</AvatarFallback>
+              <AvatarImage src="https://picsum.photos/seed/shruthi/40/40" alt="User Avatar" />
+              <AvatarFallback>S</AvatarFallback>
             </Avatar>
             <div className="flex flex-col">
-              <span className="font-semibold">John Doe</span>
-              <span className="text-xs text-muted-foreground">Fresher</span>
+              <span className="font-semibold">{portfolioData.name}</span>
+              <span className="text-xs text-muted-foreground">Student</span>
             </div>
           </div>
         </SidebarHeader>

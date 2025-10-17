@@ -8,8 +8,8 @@ const projectImages = {
 };
 
 export const portfolioData = {
-  name: 'John Doe',
-  summary: 'A highly motivated and enthusiastic computer science fresher with a strong foundation in software development and a passion for learning new technologies. Eager to leverage academic knowledge and hands-on project experience to contribute to a dynamic team and build innovative solutions.',
+  name: 'Shruthi',
+  summary: 'A dedicated and curious 19-year-old student at Sri Indu College with a foundational background from intermediate studies in Hyderabad. Passionate about technology and eager to apply my growing knowledge to real-world challenges. I am a fast learner, a collaborative team player, and excited to embark on my professional journey.',
   skills: [
     { name: 'JavaScript', level: 85 },
     { name: 'React', level: 80 },
@@ -38,16 +38,21 @@ export const portfolioData = {
     },
   ],
   contact: {
-    email: 'john.doe@email.com',
-    phone: '+1 234 567 890',
-    linkedin: 'linkedin.com/in/johndoe',
-    github: 'github.com/johndoe',
+    email: 'xxxxxxxxxxx@gmail.com',
+    phone: '1234567891',
+    linkedin: 'linkedin.com/in/shruthi-p',
+    github: 'github.com/shruthi-p',
   },
   education: [
     {
-      degree: 'Bachelor of Science in Computer Science',
-      institution: 'State University',
-      period: '2020 - 2024',
+      degree: 'B.Tech in Computer Science (Pursuing)',
+      institution: 'Sri Indu College of Engineering and Technology',
+      period: '2021 - 2025',
+    },
+     {
+      degree: 'Intermediate',
+      institution: 'Hyderabad',
+      period: '2019 - 2021',
     },
   ],
   achievements: [
