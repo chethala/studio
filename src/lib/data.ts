@@ -62,6 +62,10 @@ export const portfolioData = {
       description: 'Achieved a perfect 10 CGPA, demonstrating strong academic foundation.',
     },
     {
+      title: 'Successfully Cleared First Semester',
+      description: 'Passed all first-semester subjects, building a solid start to my engineering degree.',
+    },
+    {
       title: 'Winner, University Hackathon 2023',
       description: 'Developed a prize-winning mobile app for local community engagement within 24 hours.',
     },
