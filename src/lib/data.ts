@@ -1,3 +1,4 @@
+
 import type { ImagePlaceholder } from './placeholder-images';
 import { PlaceHolderImages } from './placeholder-images';
 
@@ -56,6 +57,10 @@ export const portfolioData = {
     },
   ],
   achievements: [
+    {
+      title: 'Secured 10 CGPA in 10th Grade',
+      description: 'Achieved a perfect 10 CGPA, demonstrating strong academic foundation.',
+    },
     {
       title: 'Winner, University Hackathon 2023',
       description: 'Developed a prize-winning mobile app for local community engagement within 24 hours.',
