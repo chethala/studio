@@ -63,7 +63,7 @@ export const portfolioData = {
     },
     {
       title: 'Successfully Cleared First Semester',
-      description: 'Passed all first-semester subjects, building a solid start to my engineering degree.',
+      description: 'Passed all first-semester subjects with good marks, building a solid start to my engineering degree.',
     },
     {
       title: 'Winner, University Hackathon 2023',
